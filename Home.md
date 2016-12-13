@@ -14,4 +14,12 @@ _Coming soon_
 * Python 3 multi-platform libraries
 * .NET Mono multi-platform libraries
 
+## Examples
 
+* Python 3 examples
+ * Example 1
+ * Example 2
+
+* .NET Mono
+ * RFExplorerSimpleClient (GUI)
+ * RFE_ScanRange (command line)
