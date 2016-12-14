@@ -1,5 +1,6 @@
 ## RF Explorer IoT for Raspberry Pi
 
+![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/RPI-5b.jpg)
 
 Currently supported module:
 
