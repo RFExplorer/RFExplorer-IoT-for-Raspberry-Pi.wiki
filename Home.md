@@ -14,6 +14,11 @@ _Coming soon_
 * [Python 3 multi-platform libraries](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
 * [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
 
+## Software downloads
+
+* [RF Explorer for Python](https://github.com/RFExplorer/RFExplorer-for-Python/releases)
+* [RF Explorer for .NET](https://github.com/RFExplorer/RFExplorer-for-.NET/releases)
+
 ## Examples
 
 * Python 3 examples
