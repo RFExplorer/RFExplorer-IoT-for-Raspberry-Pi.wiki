@@ -11,8 +11,8 @@ _Coming soon_
 
 ## Library reference
 
-* [Python 3 multi-platform libraries](https://web-aruba.arocholl.com/rfexplorer_python/hierarchy.html)
-* [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/hierarchy.html)
+* [Python 3 multi-platform libraries](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+* [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
 
 ## Examples
 
