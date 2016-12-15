@@ -8,7 +8,7 @@ Currently supported module:
 
 ## High level documentation and examples
 
-_Coming soon_
+Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/182-rf-explorer-3g-iot-for-raspberry-pi)
 
 ## Library reference
 
