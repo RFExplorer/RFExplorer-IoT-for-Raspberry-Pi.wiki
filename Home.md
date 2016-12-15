@@ -17,7 +17,7 @@ _Coming soon_
 
 ## Software downloads
 
-* Raspberry Pi raspbian OS images: [main download site](http://www.rf-explorer.com/downloads)
+* Raspberry Pi raspbian OS images: [main download site](http://www.rf-explorer.com/downloads) check section _Software for RF Explorer IoT modules_
 * [RF Explorer for Python](https://github.com/RFExplorer/RFExplorer-for-Python/releases)
 * [RF Explorer for .NET](https://github.com/RFExplorer/RFExplorer-for-.NET/releases)
 
