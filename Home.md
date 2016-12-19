@@ -12,13 +12,15 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
 
 ## Library reference
 
-* [Python 3 multi-platform libraries](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
-* [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
+* Python [wiki](https://github.com/RFExplorer/RFExplorer-for-Python/wiki)
+ * [Python 3 multi-platform libraries](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+* .NET API [wiki](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki)
+ * [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
 
 ## Software downloads
 
 * Raspberry Pi raspbian OS images: [main download site](http://www.rf-explorer.com/downloads) check section _Software for RF Explorer IoT modules_
-* [RF Explorer for Python](https://github.com/RFExplorer/RFExplorer-for-Python/releases)
+* [RF Explorer for Python](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Installing-RFExplorer-Python-library)
 * [RF Explorer for .NET](https://github.com/RFExplorer/RFExplorer-for-.NET/releases)
 
 ## Examples
