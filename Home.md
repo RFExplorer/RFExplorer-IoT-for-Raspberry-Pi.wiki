@@ -26,8 +26,8 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
 ## Examples
 
 * Python 3 examples
- * Example 1
- * Example 2
+ * [Example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-1)
+ * [Example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-2)
 
 * .NET Mono
  * RFExplorerSimpleClient (GUI)
