@@ -30,6 +30,6 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
  * [Example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-1)
  * [Example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-2)
 
-* .NET Mono
+* .NET Mono (coming soon)
  * RFExplorerSimpleClient (GUI)
  * RFE_ScanRange (command line)
