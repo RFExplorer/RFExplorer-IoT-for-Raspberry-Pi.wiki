@@ -13,10 +13,10 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
 ## Library reference
 
 * Python [wiki link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki)
- * [Python 3 multi-platform libraries](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-library-reference)
- * [Class reference](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+    * [Python 3 multi-platform libraries](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-library-reference)
+    * [Class reference](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
 * .NET API [wiki link](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki)
- * [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
+    * [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
 
 ## Software downloads
 
@@ -27,9 +27,9 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
 ## Examples
 
 * Python 3 examples
- * [Example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-1)
- * [Example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-2)
+    * [Example 1](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-1)
+    * [Example 2](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-Example-IoT-2)
 
-* .NET Mono (coming soon)
- * RFExplorerSimpleClient (GUI)
- * RFE_ScanRange (command line)
+* .NET Mono
+    * RFExplorerSimpleClient (GUI) - info TBD
+    * RFE_ScanRange - see details in readme.txt file inside RFE_ScanRange folder 
