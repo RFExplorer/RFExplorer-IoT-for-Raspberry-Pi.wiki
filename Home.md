@@ -14,9 +14,9 @@ Visit [Product Specification](http://j3.rf-explorer.com/60-rfe/specifications/18
 
 * Python [wiki link](https://github.com/RFExplorer/RFExplorer-for-Python/wiki)
     * [Python 3 multi-platform libraries](https://github.com/RFExplorer/RFExplorer-for-Python/wiki/Python-library-reference)
-    * [Class reference](https://web-aruba.arocholl.com/rfexplorer_python/annotated.html)
+    * [Class reference](https://j3.rf-explorer.com/pythonAPI/annotated.html)
 * .NET API [wiki link](https://github.com/RFExplorer/RFExplorer-for-.NET/wiki)
-    * [.NET Mono multi-platform libraries](https://web-aruba.arocholl.com/RFECommunicator/annotated.html)
+    * [.NET Mono multi-platform libraries](https://j3.rf-explorer.com/dotnetAPI/annotated.html)
 
 ## Software downloads
 
