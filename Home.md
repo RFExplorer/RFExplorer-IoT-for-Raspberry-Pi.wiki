@@ -2,9 +2,9 @@
 
 ![](http://j3.rf-explorer.com/images/stories/RFExplorer/IoT/RPI-5b.jpg)
 
-Currently supported module:
+Order online:
 
-* RF Explorer 3G+ IoT for Raspberry Pi: [link](https://www.seeedstudio.com/RF-Explorer-3G%2B-IoT-for-Raspberry-Pi-p-2770.html)
+* RF Explorer 3G+ IoT for Raspberry Pi: [link](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/114990814/6578352)
 
 ## High level documentation and examples
 
